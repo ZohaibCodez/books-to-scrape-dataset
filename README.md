@@ -1,4 +1,14 @@
-# Books to Scrape Dataset
+# 📦 Books Scraper — Dataset for RAG & AI Projects
+
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+![Python](https://img.shields.io/badge/Python-3.11+-blue.svg)
+![Scraping Status](https://img.shields.io/badge/status-data%20scraping%20in%20progress-orange.svg)
+![Last Commit](https://img.shields.io/github/last-commit/ZohaibCodez/books-scraper)
+![GitHub Stars](https://img.shields.io/github/stars/ZohaibCodez/books-scraper)
+![GitHub Forks](https://img.shields.io/github/forks/ZohaibCodez/books-scraper)
+![Dataset Size](https://img.shields.io/badge/dataset-60%20books-lightblue.svg)
+
+---
 
 A robust web scraping system for collecting book data from [books.toscrape.com](https://books.toscrape.com) using AI-powered extraction with crawl4ai and Gemini LLM. This project demonstrates advanced web crawling techniques with structured data extraction for RAG (Retrieval-Augmented Generation) applications.
 
