@@ -1,12 +1,12 @@
 # 📦 Books Scraper — Dataset for RAG & AI Projects
 
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
-![Python](https://img.shields.io/badge/Python-3.11+-blue.svg)
-![Scraping Status](https://img.shields.io/badge/status-data%20scraping%20in%20progress-orange.svg)
-![Last Commit](https://img.shields.io/github/last-commit/ZohaibCodez/books-scraper)
-![GitHub Stars](https://img.shields.io/github/stars/ZohaibCodez/books-scraper)
-![GitHub Forks](https://img.shields.io/github/forks/ZohaibCodez/books-scraper)
-![Dataset Size](https://img.shields.io/badge/dataset-60%20books-lightblue.svg)
+![Python](https://img.shields.io/badge/Python-3.11%2B-blue.svg)
+![Scraping Status](https://img.shields.io/badge/status-data%20scraped%20successfully-orange.svg)
+![Last Commit](https://img.shields.io/github/last-commit/ZohaibCodez/books-to-scrape-dataset)
+![GitHub Stars](https://img.shields.io/github/stars/ZohaibCodez/books-to-scrape-dataset)
+![GitHub Forks](https://img.shields.io/github/forks/ZohaibCodez/books-to-scrape-dataset)
+![Dataset Size](https://img.shields.io/github/repo-size/ZohaibCodez/books-to-scrape-dataset)
 
 ---
 
